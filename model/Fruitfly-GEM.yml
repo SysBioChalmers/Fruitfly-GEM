@@ -63131,7 +63131,7 @@
       - MAM02644c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -76829,7 +76829,7 @@
       - MAM01597c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -76847,7 +76847,7 @@
       - MAM02444c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: beg or FASN2
+    - gene_reaction_rule: beg or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -76868,7 +76868,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76888,7 +76888,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76907,7 +76907,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76927,7 +76927,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG16935 or FASN2
+    - gene_reaction_rule: CG16935 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76947,7 +76947,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76968,7 +76968,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -76987,7 +76987,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77007,7 +77007,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77028,7 +77028,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77049,7 +77049,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77068,7 +77068,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77088,7 +77088,7 @@
       - MAM02643c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77109,7 +77109,7 @@
       - MAM02643c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77130,7 +77130,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77149,7 +77149,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77169,7 +77169,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77190,7 +77190,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77211,7 +77211,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77230,7 +77230,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77250,7 +77250,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77270,7 +77270,7 @@
       - MAM02344c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -77290,7 +77290,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77311,7 +77311,7 @@
       - MAM02555c: -1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77330,7 +77330,7 @@
       - MAM02130c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77350,7 +77350,7 @@
       - MAM02972c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77370,7 +77370,7 @@
       - MAM02972c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -77390,7 +77390,7 @@
       - MAM02972c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: CG12170 or FASN2
+    - gene_reaction_rule: CG12170 or FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77411,7 +77411,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77430,7 +77430,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77450,7 +77450,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (even-chain)
     - annotation: !!omap
@@ -77470,7 +77470,7 @@
       - MAM02674c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -78185,7 +78185,7 @@
       - MAM02774c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78204,7 +78204,7 @@
       - MAM02773c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78222,7 +78222,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78238,7 +78238,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78256,7 +78256,7 @@
       - MAM02693c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78275,7 +78275,7 @@
       - MAM02693c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78293,7 +78293,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78309,7 +78309,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78327,7 +78327,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78346,7 +78346,7 @@
       - MAM02442c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78364,7 +78364,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78380,7 +78380,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78398,7 +78398,7 @@
       - MAM02615c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78417,7 +78417,7 @@
       - MAM02615c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78435,7 +78435,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78451,7 +78451,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78469,7 +78469,7 @@
       - MAM03115c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78488,7 +78488,7 @@
       - MAM03115c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78506,7 +78506,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78522,7 +78522,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78540,7 +78540,7 @@
       - MAM03048c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78558,7 +78558,7 @@
       - MAM03051c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -78578,7 +78578,7 @@
       - MAM03048c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78596,7 +78596,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78612,7 +78612,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78630,7 +78630,7 @@
       - MAM02687c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78648,7 +78648,7 @@
       - MAM02690c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -78668,7 +78668,7 @@
       - MAM02687c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78686,7 +78686,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78702,7 +78702,7 @@
       - MAM02040c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78720,7 +78720,7 @@
       - MAM02555c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis (odd-chain)
     - annotation: !!omap
@@ -78738,7 +78738,7 @@
       - MAM02456c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -79740,7 +79740,7 @@
       - MAM03391c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -79777,7 +79777,7 @@
       - MAM03392c: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -79815,7 +79815,7 @@
       - MAM03392c: -1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: FASN2
+    - gene_reaction_rule: FASN1 or FASN2
     - subsystem:
       - Fatty acid biosynthesis
     - annotation: !!omap
@@ -120041,7 +120041,7 @@
       - MAM01965e: 1.0
     - lower_bound: -1000.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: Glut1 or CG7882 or sut2 or sut3 or Tret1-2 or sut1
+    - gene_reaction_rule: Glut1 or CG7882 or sut2 or sut3 or Tret1-2 or Tret1-1 or nebu or CG31100 or sut1
     - subsystem:
       - Transport reactions
     - references: PMID:11780753;PMID:11780754;PMID:11882499;PMID:16314530;PMID:16669350;PMID:9770484
@@ -228265,7 +228265,7 @@
       - MAM02751m: 1.0
     - lower_bound: 0.0
     - upper_bound: 1000.0
-    - gene_reaction_rule: Gs2
+    - gene_reaction_rule: Gs1
     - subsystem:
       - Alanine, aspartate and glutamate metabolism
     - annotation: !!omap
@@ -229508,6 +229508,9 @@
     - id: CG31075
     - name: CG31075
   - !!omap
+    - id: CG31100
+    - name: CG31100
+  - !!omap
     - id: CG31121
     - name: CG31121
   - !!omap
@@ -230705,6 +230708,9 @@
     - id: Etfb
     - name: Etfb
   - !!omap
+    - id: FASN1
+    - name: FASN1
+  - !!omap
     - id: FASN2
     - name: FASN2
   - !!omap
@@ -230977,6 +230983,9 @@
   - !!omap
     - id: Grx5
     - name: Grx5
+  - !!omap
+    - id: Gs1
+    - name: Gs1
   - !!omap
     - id: Gs2
     - name: Gs2
@@ -232673,6 +232682,9 @@
     - id: Treh
     - name: Treh
   - !!omap
+    - id: Tret1-1
+    - name: Tret1-1
+  - !!omap
     - id: Tret1-2
     - name: Tret1-2
   - !!omap
@@ -233422,6 +233434,9 @@
   - !!omap
     - id: nan
     - name: nan
+  - !!omap
+    - id: nebu
+    - name: nebu
   - !!omap
     - id: nej
     - name: nej
