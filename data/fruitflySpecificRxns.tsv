@@ -30,4 +30,4 @@ rxns	equations	ub	lb	eccodes	subSystems	grRules	rxnReferences	rxnConfidenceScore
 "MAR15053"	"tryptamine[c] + secologanin[c] => H2O[c] + 3-alphaS-strictosidine[c]"	1000	0	"4.3.3.2"	"Indole alkaloid biosynthesis"	"Ssl2"	""	2	"R03738"	"STRICTOSIDINE-SYNTHASE-RXN"	""	"MNXR108386"
 "MAR15054"	"H2O[c] + O2[c] + L-dopa[c] => CO2[c] + NH3[c] + H2O2[c] + 3,4-dihydroxyphenylacetaldehyde[c]"	1000	0	"4.1.1.107"	"Tyrosine metabolism"	"amd"	""	2	"R11916"	"RXN-19275"	""	"MNXR170522"
 "MAR15055"	"2 GSH[c] + 6-pyruvoyltetrahydropterin[c] => H2O[c] + GSSG[c] + pyrimidodiazepine[c]"	1000	0	"1.5.4.1"	"Glutathione metabolism"	"se"	""	2	"R03984"	"1.5.4.1-RXN"	""	"MNXR152018"
-"MAR15056"	"nicotinamide[c] + H2O[c] => nicotinate[c] + NH3[c] + H+[c]"	1000	0	"3.5.1.19"	"Nicotinate and nicotinamide metabolism"	"Naam"	"PMID:18678867"	4	"R01268"	"NICOTINAMID-RXN"	""	"MNXR101977"
+"MAR15095"	"nicotinamide[c] + H2O[c] => nicotinate[c] + NH4+[c]"	1000	0	"3.5.1.19"	"Nicotinate and nicotinamide metabolism"	"Naam"	"PMID:18678867"	4	"R01268"	"NICOTINAMID-RXN"	""	"MNXR101977"
