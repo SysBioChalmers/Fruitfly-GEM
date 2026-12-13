@@ -142473,7 +142473,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: ND-ACP and ND-75 and ND-B15 and (CG40472 or ND-AGGG) and ND-B18 and ND-23 and (ND-20 or ND-20L) and ND-B12 and ND-19 and ND-MWFE and ND-13B and ND-42 and ND-B8 and ND-SGDH and ND-39 and ND-PDSW and ND-13A and NP15.6 and ND-B22 and ND-B14.5B and ND-49 and ND-18 and ND-ASHI and ND-51 and ND-15 and ND-B14.7 and ND-24 and ND-MNLL and ND-B17.2 and ND-B14 and ND-B16.6 and ND-MLRQ and mt:ND2 and mt:ND5 and mt:ND3 and mt:ND4 and mt:ND1 and mt:ND4L and ND-30 and ND-B14.5A
     - subsystem:
-      - Vitamin E metabolism
+      - Oxidative phosphorylation
     - annotation: !!omap
       - ec-code:
         - 7.1.1.2
@@ -228247,7 +228247,7 @@
     - upper_bound: 1000.0
     - gene_reaction_rule: UQCR-C1 and UQCR-6.4 and UQCR-C2 and (UQCR-14 or UQCR-14L) and UQCR-Q and RFeSP and (UQCR-11 or UQCR-11L) and (Cyt-c1 or Cyt-c1L) and ox and mt:Cyt-b
     - subsystem:
-      - Miscellaneous
+      - Oxidative phosphorylation
     - annotation: !!omap
       - ec-code:
         - 7.1.1.8
